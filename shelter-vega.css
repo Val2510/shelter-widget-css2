@@ -1,0 +1,86 @@
+/* основной красный */
+:root {
+    --shelter-accent: #C72B32;
+}
+
+/* ===== КРУПНЫЕ КНОПКИ (ИСКАТЬ, ДОБАВИТЬ НОМЕР, ГОТОВО и т.п.) ===== */
+/* ВАЖНО: здесь НЕ трогаем голый button, только кнопки с классами .btn/.button и input-ы */
+
+.btn,
+.button,
+input[type="button"],
+input[type="submit"],
+a.btn,
+a.button {
+    background-color: var(--shelter-accent) !important;
+    color: #ffffff !important;
+    border-radius: 10px !important;
+    border: 2px solid var(--shelter-accent) !important;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color .2s ease-in-out,
+        color .2s ease-in-out,
+        border-color .2s ease-in-out,
+        box-shadow .2s ease-in-out,
+        transform .2s ease-in-out;
+}
+
+/* hover / focus на этих больших кнопках */
+.btn:hover,
+.btn:focus-visible,
+.button:hover,
+.button:focus-visible,
+a.btn:hover,
+a.btn:focus-visible,
+a.button:hover,
+a.button:focus-visible,
+input[type="button"]:hover,
+input[type="button"]:focus-visible,
+input[type="submit"]:hover,
+input[type="submit"]:focus-visible {
+    background-color: #ffffff !important;
+    color: var(--shelter-accent) !important;
+    border-color: var(--shelter-accent) !important;
+}
+
+/* ===== ПЛЮС / МИНУС В СЧЁТЧИКЕ ГОСТЕЙ ===== */
+/* Берём размер и позиционирование из main.css Shelter,
+   мы только красим знак и гарантируем прозрачный фон */
+
+.b-input-spinner button[data-spin],
+.js-input-spinner button[data-spin] {
+    color: var(--shelter-accent) !important;      /* красный + / - */
+    background-color: transparent !important;     /* прозрачный фон как в оригинале */
+    border: 0 !important;                         /* без рамки, как задумано Shelter */
+    font-weight: 600;
+}
+
+/* ===== ЗАГОЛОВКИ ===== */
+
+h1, h2, h3, h4, h5, h6,
+.widget-title,
+.search-title,
+.room-title {
+    color: var(--shelter-accent) !important;
+}
+
+/* ===== ЦЕНЫ ===== */
+
+.price,
+.room-price,
+.total-price,
+.tariff-price,
+.currency {
+    color: var(--shelter-accent) !important;
+}
+
+/* ===== ИКОНКИ ===== */
+
+.icon,
+i,
+svg {
+    color: var(--shelter-accent) !important;
+    fill: var(--shelter-accent) !important;
+    stroke: var(--shelter-accent) !important;
+}
